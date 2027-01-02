@@ -1,6 +1,10 @@
 # claude-code-local-tools
 
 [![test](https://github.com/fromyuma712-eng/claude-code-local-tools/actions/workflows/test.yml/badge.svg)](https://github.com/fromyuma712-eng/claude-code-local-tools/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![python: 3.12](https://img.shields.io/badge/python-3.12-lightgrey.svg)
+
+日本語 | [English](README.en.md)
 
 Claude Code（Anthropic のコーディングエージェント）と組んで作業するときに、**LLM に毎回やらせると高くつく決まった処理**を手元で済ませるための小さな道具集。どれも標準ライブラリ（Python）か OS 付属の機能（curl・WebKit）だけで動き、外部サービスや課金を使わない。
 
@@ -26,6 +30,10 @@ Claude Code（Anthropic のコーディングエージェント）と組んで�
 ## 試験
 
 `python3 -I tests/test_page_text.py`（ネットワークを使わない単体試験）。push と pull request のたびに GitHub Actions で、全ファイルの構文検査とこの試験を実行する。
+
+## 貢献
+
+不具合の報告と提案は [CONTRIBUTING.md](CONTRIBUTING.md)、脆弱性の報告は [SECURITY.md](SECURITY.md) を見てください。変更の経緯は [CHANGELOG.md](CHANGELOG.md) にあります。
 
 ## AI の使用について
 
